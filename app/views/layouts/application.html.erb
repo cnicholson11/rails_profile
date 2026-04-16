@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>RailsProfile</title>
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <%= link_to "Colin", root_path, class: "navbar-brand" %>
+
+      <div>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><%= link_to "Home", root_path, class: "nav-link" %></li>
+          <li class="nav-item"><%= link_to "About", "/about", class: "nav-link" %></li>
+          <li class="nav-item"><%= link_to "Portfolio", "/portfolio", class: "nav-link" %></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <%= yield %>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+    <i class="fa fa-github"></i>
+    <i class="fa fa-linkedin"></i>
+    <p>© 2026 Colin Nicholson</p>
+  </footer>
+
+  </body>
+</html>
